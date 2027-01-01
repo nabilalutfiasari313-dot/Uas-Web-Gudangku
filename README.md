@@ -130,4 +130,4 @@ Akun **user** tidak memiliki tombol Tambah, Ubah, dan Hapus. User hanya dapat me
 
 ## Tautan
 - Video YouTube: https://www.youtube.com/watch?v=9bDXAeC_CzE
-- Laporan: [Laporan_UAS_Gudangku.pdf](Laporan_UAS_Gudangku.pdf)
+- Laporan: https://github.com/user-attachments/files/37071538/Laporan_UAS_Gudangku.pdf
